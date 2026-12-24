@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SmartTraveller — plan your journey with travel options and safety tools in one place.">
+  <title>SmartTraveller | Travel the world. Return home safe.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="SmartTraveller home">
+      <span class="brand-mark">S</span><span>Smart<span class="brand-light">Traveller</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#plan">Plan a trip</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#vehicles">Vehicles</a>
+      <a href="#safety">Safety features</a>
+    </nav>
+    <a class="nav-emergency" href="#safety">◎ Emergency SOS</a>
+    <a class="menu-link" href="#plan" aria-label="Go to trip planner">☰</a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> YOUR SAFETY IS OUR COMPASS</span>
+        <h1>Travel the world.<br><span>Return home safe.</span></h1>
+        <blockquote>“The world is a book, and those who do not travel read only one page — but the wisest travellers always carry a way home.”</blockquote>
+        <p class="hero-description">Plan trips worldwide with real-time emergency support. One tap alerts your guardians, shares your live location, and connects you to help — instantly.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#plan">Start planning <span>→</span></a>
+          <a class="button button-danger" href="#safety">◎ &nbsp; Emergency SOS</a>
+        </div>
+        <div class="trust-row">
+          <span class="avatar-stack"><i>●</i><i>●</i><i>●</i><i>●</i></span>
+          <span>10k+ happy travellers</span>
+          <span class="trust-stars">★★★★★</span><span>4.9/5 safety rating</span>
+          <span class="live-label">✓ Live location sharing</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="floating-card location-card"><span class="pin-icon">⌖</span><div><b>You're on the map</b><small>Location sharing ready</small></div><span class="online-dot"></span></div>
+        <div class="floating-card trip-card"><span class="trip-icon">✈</span><div><b>Your next adventure</b><small>Starts with a safer plan</small></div></div>
+        <div class="image-caption"><span>✦</span> Explore confidently. Travel safely.</div>
+      </div>
+    </section>
+
+    <section class="planner section-wrap" id="plan">
+      <div class="section-heading">
+        <span class="eyebrow">✦ PLAN YOUR TRIP</span>
+        <h2>Where will the world<br>take you next?</h2>
+        <p>Pick your start, destination, dates, and ride. We'll calculate the cost, apply festival discounts, and keep your guardians informed every step of the way.</p>
+      </div>
+      <form class="trip-form">
+        <div class="field"><label for="from">⌖ &nbsp; From</label><input id="from" type="text" placeholder="Starting city"></div>
+        <div class="field"><label for="to">⌖ &nbsp; To</label><input id="to" type="text" placeholder="Destination"></div>
+        <div class="field"><label for="depart">▣ &nbsp; Depart</label><input id="depart" type="date"></div>
+        <div class="field"><label for="return">▣ &nbsp; Return</label><input id="return" type="date"></div>
+        <div class="field"><label for="travellers">♙ &nbsp; Travellers</label><input id="travellers" type="number" min="1" value="2"></div>
+        <div class="field"><label for="discount">％ &nbsp; Discount / Festival Code</label><input id="discount" type="text" placeholder="e.g. FESTIVE30"></div>
+        <div class="estimated"><span>Estimated total</span><strong>$0 <small>USD</small></strong></div>
+        <div class="ride-label">Choose your ride</div>
+        <div class="ride-options">
+          <label class="ride-option"><input type="radio" name="ride" checked><span>✈</span> Flight</label>
+          <label class="ride-option"><input type="radio" name="ride"><span>▰</span> Train</label>
+          <label class="ride-option"><input type="radio" name="ride"><span>♧</span> Cruise</label>
+          <label class="ride-option"><input type="radio" name="ride"><span>▣</span> Bus</label>
+          <label class="ride-option"><input type="radio" name="ride"><span>🚙</span> Car rental</label>
+          <label class="ride-option"><input type="radio" name="ride"><span>⌂</span> Camper</label>
+        </div>
+        <button class="button button-primary form-submit" type="button">⌕ &nbsp; Plan My Trip</button>
+      </form>
+    </section>
+
+    <section class="section-wrap vehicle-section" id="vehicles">
+      <div class="section-heading left-heading">
+        <span class="eyebrow">✦ TRAVEL VEHICLES</span>
+        <h2>Every way to get there</h2>
+        <p>From sky to sea to open road — pick the ride that fits your journey, budget, and crew.</p>
+      </div>
+      <div class="vehicle-grid">
+        <article class="vehicle-card">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=85" alt="Passenger airplane above the clouds">
+          <div class="vehicle-content"><div class="card-top"><span class="type-tag">✈ Flight</span><span class="price">$420 <small>/person</small></span></div><h3>SkyJet Airliner</h3><p>Long-haul comfort with premium economy and onboard Wi-Fi.</p><div class="specs"><span>♙ 420</span><span>◷ 850</span><span>▣ 220</span></div><div class="card-bottom"><span class="insured">✓ Insured</span><a href="#plan">Explore →</a></div></div>
+        </article>
+        <article class="vehicle-card">
+          <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1000&q=85" alt="Train travelling through a scenic landscape">
+          <div class="vehicle-content"><div class="card-top"><span class="type-tag">▰ Train</span><span class="price">$95 <small>/person</small></span></div><h3>Veloce Express</h3><p>High-speed rail connecting major cities with scenic views.</p><div class="specs"><span>♙ 250</span><span>◷ 250</span><span>▣ 400</span></div><div class="card-bottom"><span class="insured">✓ Insured</span><a href="#plan">Explore →</a></div></div>
+        </article>
+        <article class="vehicle-card">
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1000&q=85" alt="Cruise ship at sea">
+          <div class="vehicle-content"><div class="card-top"><span class="type-tag">♧ Cruise</span><span class="price">$680 <small>/person</small></span></div><h3>Horizon Cruise</h3><p>All-inclusive ocean voyages with dining, entertainment, and views.</p><div class="specs"><span>♙ 40</span><span>◷ 40</span><span>▣ 2600</span></div><div class="card-bottom"><span class="insured">✓ Insured</span><a href="#plan">Explore →</a></div></div>
+        </article>
+        <article class="vehicle-card">
+          <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=1000&q=85" alt="Modern passenger coach bus">
+          <div class="vehicle-content"><div class="card-top"><span class="type-tag">▣ Bus</span><span class="price">$38 <small>/person</small></span></div><h3>CityLink Coach</h3><p>Affordable intercity travel with reclining seats and Wi-Fi.</p><div class="specs"><span>♙ 90</span><span>◷ 90</span><span>▣ 400</span></div><div class="card-bottom"><span class="insured">✓ Insured</span><a href="#plan">Explore →</a></div></div>
+        </article>
+        <article class="vehicle-card">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85" alt="Luxury car on a road">
+          <div class="vehicle-content"><div class="card-top"><span class="type-tag">🚙 Car Rental</span><span class="price">$120 <small>/day</small></span></div><h3>Wanderer SUV</h3><p>Flexible road trips with comfort, space, and dependable support.</p><div class="specs"><span>♙ 5</span><span>◷ 110</span><span>▣ 4</span></div><div class="card-bottom"><span class="insured">✓ Insured</span><a href="#plan">Explore →</a></div></div>
+        </article>
+        <article class="vehicle-card">
+          <img src="https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=1000&q=85" alt="Camper van beside a campsite">
+          <div class="vehicle-content"><div class="card-top"><span class="type-tag">⌂ Camper</span><span class="price">$160 <small>/day</small></span></div><h3>Nomad Campervan</h3><p>Your home on wheels for open roads and off-grid adventures.</p><div class="specs"><span>♙ 4</span><span>◷ 100</span><span>▣ 2</span></div><div class="card-bottom"><span class="insured">✓ Insured</span><a href="#plan">Explore →</a></div></div>
+        </article>
+      </div>
+      <div class="center-action"><a class="button button-secondary" href="#plan">View all travel options →</a></div>
+    </section>
+
+    <section class="section-wrap destinations-section" id="destinations">
+      <div class="section-heading left-heading">
+        <span class="eyebrow">✦ POPULAR DESTINATIONS</span>
+        <h2>Loved by travellers<br>worldwide</h2>
+        <p>Hand-picked spots with safety ratings, local guides, and instant guardian alerts built in.</p>
+      </div>
+      <div class="destination-grid">
+        <article class="destination-card destination-large"><img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=85" alt="Beautiful tropical coastal destination"><div class="destination-overlay"><span class="rating">★ 4.9</span><span class="destination-country">INDONESIA</span><h3>Bali</h3><p>Sun-kissed beaches, rice terraces, and spiritual temples.</p><b>From $540</b></div></article>
+        <article class="destination-card"><img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=85" alt="Colourful Italian coastal village"><div class="destination-overlay"><span class="rating">★ 4.8</span><span class="destination-country">ITALY</span><h3>Amalfi Coast</h3><p>Coastal villages and Mediterranean charm.</p><b>From $680</b></div></article>
+        <article class="destination-card"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=85" alt="New York city skyline"><div class="destination-overlay"><span class="rating">★ 4.7</span><span class="destination-country">UNITED STATES</span><h3>New York</h3><p>Iconic streets, culture, and city lights.</p><b>From $720</b></div></article>
+      </div>
+    </section>
+
+    <section class="safety-section" id="safety">
+      <div class="section-wrap safety-wrap">
+        <div class="section-heading left-heading">
+          <span class="eyebrow">✦ YOUR SAFETY, OUR PRIORITY</span>
+          <h2>Travel freely.<br><span>We've got your back.</span></h2>
+          <p>SmartTraveller keeps your trusted people close, even when your journey takes you far from home.</p>
+          <a class="button button-danger" href="#safety-tools">◎ &nbsp; Emergency SOS</a>
+        </div>
+        <div class="safety-grid" id="safety-tools">
+          <article class="safety-card"><span class="safety-icon">◎</span><h3>One-tap SOS</h3><p>Trigger an instant distress signal that alerts your guardians and emergency services with your live location.</p></article>
+          <article class="safety-card"><span class="safety-icon">◉</span><h3>Voice Assistant</h3><p>Can't type? Just speak. Say “call mom” or “police” and the assistant connects you instantly.</p></article>
+          <article class="safety-card"><span class="safety-icon">➤</span><h3>Live Location Sharing</h3><p>Your guardians see real-time coordinates the moment you enable sharing — no app installs required.</p></article>
+          <article class="safety-card"><span class="safety-icon">♧</span><h3>Instant Guardian Alerts</h3><p>No more hour-long delays. Your family is notified within seconds of an emergency.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap safety-promise">
+      <div><span class="eyebrow">✦ SAFETY CENTRE</span><h2>Your guardian's peace of mind<br>is always within reach.</h2></div>
+      <div class="promise-list"><p>✓ &nbsp; No more searching for guardian numbers</p><p>✓ &nbsp; No more delayed help or poor coordination</p><p>✓ &nbsp; No more panic about who to call first</p><p>✓ &nbsp; No more hard-to-share locations</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-mark">S</span><span>Smart<span class="brand-light">Traveller</span></span></a>
+    <p>Plan trips worldwide with a safety net. Your guardians are always one tap away.</p>
+    <div class="footer-links"><a href="#plan">Plan a trip</a><a href="#destinations">Destinations</a><a href="#vehicles">Vehicles</a><a href="#safety">Safety features</a></div>
+    <small>© 2026 SmartTraveller. Travel smart. Travel safe.</small>
+  </footer>
+</body>
+</html>
